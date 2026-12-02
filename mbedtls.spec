@@ -16,10 +16,10 @@
 Summary:	An SSL library
 Name:		mbedtls
 Version:	3.6.8
-Release:	1
+Release:	2
 License:	Apache 2.0
 Group:		System/Libraries
-Url:		https://tls.mbed.org
+Url:		https://github.com/Mbed-TLS/mbedtls
 # This is the official download location...
 # Source0:	https://tls.mbed.org/download/mbedtls-%{version}-apache.tgz
 # Sometimes newer versions can be found here - but they appear to be
